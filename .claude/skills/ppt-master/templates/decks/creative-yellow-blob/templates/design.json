@@ -1,0 +1,276 @@
+{
+  "canvas": {"width": 1920, "height": 1080, "unit": "px"},
+  "tokens": {
+    "colors": {
+      "primary": "#F9DB2F",
+      "tint_light": "#FFF9DB",
+      "tint_deep": "#FCF1AF",
+      "background": "#FFFFFF",
+      "surface_float": "#FFFFFF",
+      "text_heading": "#404040",
+      "text_body": "#707070",
+      "text_muted": "#A2A2A2",
+      "text_on_primary": "#FFFFFF",
+      "rule_grey": "#D9D9D9",
+      "chart_secondary": "#595959"
+    },
+    "typography": {
+      "display":     {"font": "Montserrat", "fallback": "Pretendard, \"Malgun Gothic\", sans-serif", "size_pt": 54, "weight": 700, "line_height": 1.15, "letter_spacing": -0.01},
+      "h1_section":  {"font": "Montserrat", "fallback": "Pretendard, \"Malgun Gothic\", sans-serif", "size_pt": 56, "weight": 700, "line_height": 1.15, "letter_spacing": -0.01},
+      "h2_page":     {"font": "Montserrat", "fallback": "Pretendard, \"Malgun Gothic\", sans-serif", "size_pt": 40, "weight": 700, "line_height": 1.2, "letter_spacing": -0.005},
+      "kicker":      {"font": "Montserrat", "fallback": "Pretendard, \"Malgun Gothic\", sans-serif", "size_pt": 14, "weight": 400, "line_height": 1.2, "letter_spacing": 0.25},
+      "label":       {"font": "Montserrat", "fallback": "Pretendard, \"Malgun Gothic\", sans-serif", "size_pt": 20, "weight": 700, "line_height": 1.3, "letter_spacing": 0},
+      "body":        {"font": "Montserrat", "fallback": "Pretendard, \"Malgun Gothic\", sans-serif", "size_pt": 10, "weight": 400, "line_height": 1.7, "letter_spacing": 0},
+      "caption":     {"font": "Montserrat", "fallback": "Pretendard, \"Malgun Gothic\", sans-serif", "size_pt": 9, "weight": 400, "line_height": 1.6, "letter_spacing": 0},
+      "num_display": {"font": "Montserrat", "fallback": "Pretendard, \"Malgun Gothic\", sans-serif", "size_pt": 36, "weight": 700, "line_height": 1.0, "letter_spacing": 0},
+      "num_badge":   {"font": "Montserrat", "fallback": "Pretendard, \"Malgun Gothic\", sans-serif", "size_pt": 28, "weight": 700, "line_height": 1.0, "letter_spacing": 0}
+    },
+    "spacing": {"base": 8, "space_xs": 8, "space_sm": 16, "space_md": 32, "space_lg": 48, "space_xl": 96, "card_pad": 48},
+    "grid": {"columns": 12, "gutter": 24, "margin": {"top": 120, "right": 144, "bottom": 120, "left": 144}},
+    "effects": {
+      "radius_card":  {"radius": 36},
+      "radius_photo": {"radius": 40},
+      "radius_frame": {"radius": 48},
+      "radius_pill":  {"radius": 999},
+      "shadow_float": {"x": 0, "y": 8, "blur": 24, "color": "#000000", "opacity": 0.10},
+      "shadow_card":  {"x": 0, "y": 12, "blur": 32, "color": "#000000", "opacity": 0.08},
+      "tint_gradient": {"type": "linear", "angle_deg": 135, "from": "#FFF9DB", "to": "#FCF1AF"},
+      "photo_tint_overlay": {"blend": "multiply", "color": "#F9DB2F", "opacity": 0.78}
+    }
+  },
+  "master": {
+    "elements": [
+      {"id": "bg", "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"id": "safe_area", "type": "guide", "x": 144, "y": 120, "w": 1632, "h": 840, "style": {}, "token_refs": ["grid.margin"], "source": "측정", "confidence": "높음"},
+      {"id": "title_zone", "type": "guide", "x": 144, "y": 120, "w": 1632, "h": 160, "style": {}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"id": "accent_rule", "type": "shape", "x": 144, "y": 296, "w": 120, "h": 8, "style": {"fill": "#F9DB2F"}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "높음"},
+      {"id": "content_zone", "type": "guide", "x": 144, "y": 320, "w": 1632, "h": 640, "style": {}, "token_refs": ["grid"], "source": "추정", "confidence": "중간"}
+    ],
+    "absent": ["logo", "page_number", "header", "footer", "divider_line"]
+  },
+  "layouts": [
+    {"id": "L-COVER", "type": "표지", "elements": ["title_block_left_third", "large_edge_blob_right", "solid_dot", "float_circles"]},
+    {"id": "L-TOC", "type": "목차", "elements": ["centered_title_on_tint", "grid_2x2_numbered"]},
+    {"id": "L-SECTION", "type": "간지", "elements": ["big_title_left", "kicker_right", "full_bleed_photo_band", "primary_rules_above_below", "two_col_body"]},
+    {"id": "L-TEXT-MEDIA", "type": "본문", "elements": ["title", "accent_rule", "body", "single_media"]},
+    {"id": "L-NUP", "type": "본문", "elements": ["centered_title", "n_items_symmetric", "labels", "captions"]},
+    {"id": "L-MEDIA-FULL", "type": "본문", "elements": ["dominant_photo", "title", "body", "optional_primary_cta"]},
+    {"id": "L-DATA", "type": "데이터", "elements": ["title", "accent_rule", "chart", "optional_primary_card"]},
+    {"id": "L-PANEL-SPLIT", "type": "강조", "elements": ["primary_half_panel", "title_opposite", "body"]}
+  ],
+  "slides": [
+    {"index": 1, "layout": "L-COVER", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 1153, "y": 2, "w": 765, "h": 1076, "style": {"shape": "blob", "fill": "tint_gradient", "clipped_edges": ["right", "bottom"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "shape", "x": 2, "y": 237, "w": 228, "h": 461, "style": {"shape": "ellipse", "fill": "tint_gradient", "clipped_edges": ["left"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "shape", "x": 622, "y": 952, "w": 259, "h": 126, "style": {"shape": "ellipse", "fill": "tint_gradient", "clipped_edges": ["bottom"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 4, "type": "shape", "x": 1439, "y": 452, "w": 167, "h": 167, "style": {"shape": "ellipse", "fill": "#FFFFFF", "shadow": "shadow_float"}, "token_refs": ["colors.surface_float", "effects.shadow_float"], "source": "측정", "confidence": "중간"},
+      {"z": 5, "type": "shape", "x": 1385, "y": 937, "w": 82, "h": 82, "style": {"shape": "ellipse", "fill": "#FFFFFF", "shadow": "shadow_float"}, "token_refs": ["colors.surface_float", "effects.shadow_float"], "source": "측정", "confidence": "중간"},
+      {"z": 6, "type": "shape", "x": 1229, "y": 76, "w": 72, "h": 72, "style": {"shape": "ellipse", "fill": "#F9DB2F"}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 7, "type": "text", "x": 383, "y": 357, "w": 1100, "h": 98, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Creative project", "style": "display"}, "token_refs": ["typography.display"], "source": "측정", "confidence": "높음"},
+      {"z": 8, "type": "text", "x": 381, "y": 494, "w": 1100, "h": 21, "style": {"align": "left", "color": "#404040", "transform": "uppercase", "oblique": true}, "text": {"content": "POWERPOINT TEMPLATE", "style": "kicker"}, "token_refs": ["typography.kicker"], "source": "측정", "confidence": "높음"},
+      {"z": 9, "type": "text", "x": 381, "y": 624, "w": 790, "h": 48, "style": {"align": "left", "color": "#707070"}, "text": {"content": "본문 2줄", "style": "body"}, "token_refs": ["typography.body"], "source": "측정", "confidence": "높음"}
+    ]},
+    {"index": 2, "layout": "L-TOC", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 242, "y": 419, "w": 1200, "h": 500, "style": {"shape": "ellipse_group", "count": 7, "fill": "tint_gradient", "note": "항목 번호 뒤와 네 모서리, 지름 115~242"}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "중간"},
+      {"z": 2, "type": "shape", "x": 652, "y": 85, "w": 145, "h": 164, "style": {"shape": "ellipse", "fill": "tint_gradient"}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "text", "x": 749, "y": 140, "w": 420, "h": 55, "style": {"align": "center", "color": "#404040"}, "text": {"content": "CONTENTS", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "중간"},
+      {"z": 4, "type": "text", "x": 380, "y": 419, "w": 230, "h": 80, "style": {"align": "left", "color": "#F9DB2F", "repeat": "2x2 at x 380/1202, y 419/734"}, "text": {"content": "01 02 03 04", "style": "num_display"}, "token_refs": ["typography.num_display", "colors.primary"], "source": "측정", "confidence": "중간"},
+      {"z": 5, "type": "text", "x": 405, "y": 455, "w": 193, "h": 42, "style": {"align": "left", "color": "#F9DB2F", "repeat": "2x2 at x 405/1226, y 455/764"}, "text": {"content": "Strength", "style": "label"}, "token_refs": ["typography.label", "colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "text", "x": 405, "y": 510, "w": 320, "h": 60, "style": {"align": "left", "color": "#707070", "repeat": "2x2"}, "text": {"content": "본문", "style": "caption"}, "token_refs": ["typography.caption"], "source": "추정", "confidence": "중간"}
+    ]},
+    {"index": 3, "layout": "L-SECTION", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "text", "x": 169, "y": 140, "w": 600, "h": 103, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Company", "style": "h1_section"}, "token_refs": ["typography.h1_section"], "source": "측정", "confidence": "중간"},
+      {"z": 2, "type": "text", "x": 1130, "y": 180, "w": 420, "h": 21, "style": {"align": "left", "color": "#404040", "transform": "uppercase", "oblique": true}, "text": {"content": "POWERPOINT TEMPLATE", "style": "kicker"}, "token_refs": ["typography.kicker"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "line", "x": 6, "y": 303, "w": 1908, "h": 12, "style": {"fill": "#F9DB2F"}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 4, "type": "image", "x": 6, "y": 316, "w": 1908, "h": 400, "style": {"split": 3, "widths": [540, 540, 814], "radius": 0}, "token_refs": [], "source": "측정", "confidence": "높음"},
+      {"z": 5, "type": "line", "x": 6, "y": 716, "w": 1908, "h": 18, "style": {"fill": "#F9DB2F"}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "text", "x": 169, "y": 800, "w": 740, "h": 180, "style": {"align": "left", "color": "#707070", "columns": 2, "second_x": 1000}, "text": {"content": "본문 2단", "style": "body"}, "token_refs": ["typography.body"], "source": "측정", "confidence": "중간"}
+    ]},
+    {"index": 4, "layout": "L-TEXT-MEDIA", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 6, "y": 6, "w": 211, "h": 224, "style": {"shape": "ellipse", "fill": "tint_gradient", "clipped_edges": ["left", "top"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "shape", "x": 289, "y": 959, "w": 259, "h": 115, "style": {"shape": "ellipse", "fill": "tint_gradient", "clipped_edges": ["bottom"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "shape", "x": 1300, "y": 109, "w": 120, "h": 120, "style": {"shape": "ellipse", "fill": "tint_gradient"}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 4, "type": "text", "x": 144, "y": 310, "w": 900, "h": 62, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Company introduction", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 5, "type": "shape", "x": 144, "y": 413, "w": 132, "h": 8, "style": {"fill": "#F9DB2F"}, "token_refs": ["master.accent_rule"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "shape", "x": 144, "y": 534, "w": 867, "h": 261, "style": {"fill": "#F9DB2F", "radius": 36}, "token_refs": ["colors.primary", "effects.radius_card"], "source": "측정", "confidence": "높음"},
+      {"z": 7, "type": "text", "x": 192, "y": 582, "w": 771, "h": 165, "style": {"align": "left", "color": "#FFFFFF"}, "text": {"content": "본문", "style": "body"}, "token_refs": ["typography.body", "colors.text_on_primary"], "source": "측정", "confidence": "높음"},
+      {"z": 8, "type": "image", "x": 1234, "y": 461, "w": 364, "h": 364, "style": {"mask": "circle"}, "token_refs": [], "source": "측정", "confidence": "높음"},
+      {"z": 9, "type": "shape", "x": 1577, "y": 322, "w": 108, "h": 108, "style": {"shape": "ellipse", "fill": "#F9DB2F"}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "중간"}
+    ]},
+    {"index": 5, "layout": "L-TEXT-MEDIA", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 1552, "y": 862, "w": 326, "h": 212, "style": {"shape": "ellipse", "fill": "tint_gradient", "clipped_edges": ["right", "bottom"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "shape", "x": 163, "y": 977, "w": 242, "h": 97, "style": {"shape": "ellipse", "fill": "tint_gradient", "clipped_edges": ["bottom"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "image", "x": 1087, "y": 6, "w": 827, "h": 855, "style": {"mask": "blob", "clipped_edges": ["right"]}, "token_refs": [], "source": "측정", "confidence": "높음"},
+      {"z": 4, "type": "shape", "x": 1123, "y": 856, "w": 115, "h": 115, "style": {"shape": "ellipse", "fill": "#FFFFFF", "shadow": "shadow_float"}, "token_refs": ["colors.surface_float", "effects.shadow_float"], "source": "측정", "confidence": "중간"},
+      {"z": 5, "type": "text", "x": 145, "y": 303, "w": 700, "h": 62, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Company introduction", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "shape", "x": 145, "y": 443, "w": 133, "h": 8, "style": {"fill": "#F9DB2F"}, "token_refs": ["master.accent_rule"], "source": "측정", "confidence": "높음"},
+      {"z": 7, "type": "text", "x": 145, "y": 520, "w": 640, "h": 220, "style": {"align": "left", "color": "#707070", "paragraphs": 2}, "text": {"content": "본문", "style": "body"}, "token_refs": ["typography.body"], "source": "측정", "confidence": "높음"}
+    ]},
+    {"index": 6, "layout": "L-NUP", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 555, "y": 49, "w": 205, "h": 218, "style": {"shape": "ellipse", "fill": "tint_gradient"}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "text", "x": 646, "y": 127, "w": 628, "h": 73, "style": {"align": "center", "color": "#404040"}, "text": {"content": "Creative project", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "shape", "x": 894, "y": 413, "w": 121, "h": 121, "style": {"shape": "ellipse", "fill": "#FFFFFF", "shadow": "shadow_float", "note": "가운데 항목만"}, "token_refs": ["colors.surface_float", "effects.shadow_float"], "source": "측정", "confidence": "중간"},
+      {"z": 4, "type": "icon", "x": 338, "y": 425, "w": 85, "h": 79, "style": {"fill": "#F9DB2F", "repeat": 3, "pitch": 570, "xs": [338, 912, 1479]}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 5, "type": "text", "x": 284, "y": 572, "w": 300, "h": 36, "style": {"align": "center", "color": "#404040", "repeat": 3, "xs": [284, 858, 1428]}, "text": {"content": "Strength", "style": "label"}, "token_refs": ["typography.label"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "text", "x": 284, "y": 630, "w": 300, "h": 120, "style": {"align": "center", "color": "#707070", "repeat": 3}, "text": {"content": "본문", "style": "caption"}, "token_refs": ["typography.caption"], "source": "측정", "confidence": "중간"}
+    ]},
+    {"index": 7, "layout": "L-NUP", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 421, "y": 6, "w": 463, "h": 358, "style": {"shape": "ellipse", "fill": "tint_gradient", "clipped_edges": ["top"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "shape", "x": 686, "y": 886, "w": 265, "h": 188, "style": {"shape": "ellipse", "fill": "tint_gradient", "clipped_edges": ["bottom"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "text", "x": 650, "y": 127, "w": 620, "h": 73, "style": {"align": "center", "color": "#404040"}, "text": {"content": "Creative project", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 4, "type": "image", "x": 126, "y": 267, "w": 409, "h": 364, "style": {"radius": 0, "repeat": 3, "xs": [126, 686, 1324], "ws": [409, 548, 463]}, "token_refs": [], "source": "측정", "confidence": "높음"},
+      {"z": 5, "type": "text", "x": 126, "y": 686, "w": 409, "h": 30, "style": {"align": "center", "color": "#404040", "repeat": 3}, "text": {"content": "Strength / Weakness / Opportunity", "style": "label"}, "token_refs": ["typography.label"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "text", "x": 126, "y": 740, "w": 409, "h": 90, "style": {"align": "center", "color": "#707070", "repeat": 3}, "text": {"content": "본문", "style": "caption"}, "token_refs": ["typography.caption"], "source": "측정", "confidence": "중간"}
+    ]},
+    {"index": 8, "layout": "L-TEXT-MEDIA", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 91, "y": 6, "w": 465, "h": 322, "style": {"shape": "ellipse", "fill": "tint_gradient", "clipped_edges": ["top"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "shape", "x": 121, "y": 819, "w": 163, "h": 158, "style": {"shape": "ellipse", "fill": "tint_gradient"}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "image", "x": 199, "y": 376, "w": 498, "h": 498, "style": {"mask": "circle"}, "token_refs": [], "source": "측정", "confidence": "높음"},
+      {"z": 4, "type": "text", "x": 870, "y": 213, "w": 700, "h": 62, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Creative project", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "추정", "confidence": "중간"},
+      {"z": 5, "type": "text", "x": 870, "y": 310, "w": 700, "h": 130, "style": {"align": "left", "color": "#707070"}, "text": {"content": "본문", "style": "body"}, "token_refs": ["typography.body"], "source": "추정", "confidence": "중간"},
+      {"z": 6, "type": "shape", "x": 870, "y": 540, "w": 120, "h": 120, "style": {"shape": "ellipse", "fill": "#FFFFFF", "shadow": "shadow_float", "repeat": 2, "xs": [870, 1120]}, "token_refs": ["colors.surface_float", "effects.shadow_float"], "source": "측정", "confidence": "중간"},
+      {"z": 7, "type": "text", "x": 870, "y": 578, "w": 120, "h": 44, "style": {"align": "center", "color": "#404040", "repeat": 2}, "text": {"content": "01 02", "style": "num_badge"}, "token_refs": ["typography.num_badge"], "source": "측정", "confidence": "중간"},
+      {"z": 8, "type": "text", "x": 870, "y": 700, "w": 200, "h": 110, "style": {"align": "left", "color": "#707070", "repeat": 2}, "text": {"content": "본문", "style": "caption"}, "token_refs": ["typography.caption"], "source": "추정", "confidence": "중간"}
+    ]},
+    {"index": 9, "layout": "L-NUP", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 308, "y": 6, "w": 459, "h": 267, "style": {"shape": "ellipse", "fill": "tint_gradient", "clipped_edges": ["top"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "shape", "x": 405, "y": 947, "w": 254, "h": 121, "style": {"shape": "ellipse", "fill": "tint_gradient", "clipped_edges": ["bottom"]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "text", "x": 646, "y": 121, "w": 628, "h": 73, "style": {"align": "center", "color": "#404040"}, "text": {"content": "Creative project", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 4, "type": "shape", "x": 163, "y": 388, "w": 205, "h": 205, "style": {"shape": "ellipse", "fill": "none", "stroke": "#D9D9D9", "stroke_width": 2, "repeat": 4, "xs": [163, 628, 1081, 1528]}, "token_refs": ["colors.rule_grey"], "source": "측정", "confidence": "낮음"},
+      {"z": 5, "type": "shape", "x": 193, "y": 407, "w": 175, "h": 176, "style": {"shape": "ellipse", "fill": "#F9DB2F", "repeat": 4, "pitch": 451, "xs": [193, 646, 1093, 1546]}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "icon", "x": 236, "y": 450, "w": 60, "h": 60, "style": {"fill": "#FFFFFF", "repeat": 4}, "token_refs": ["colors.text_on_primary"], "source": "추정", "confidence": "중간"},
+      {"z": 7, "type": "text", "x": 330, "y": 350, "w": 60, "h": 50, "style": {"align": "left", "color": "#F9DB2F", "repeat": 4}, "text": {"content": "1 2 3 4", "style": "num_badge"}, "token_refs": ["typography.num_badge", "colors.primary"], "source": "측정", "confidence": "중간"},
+      {"z": 8, "type": "text", "x": 145, "y": 640, "w": 280, "h": 30, "style": {"align": "center", "color": "#404040", "repeat": 4, "xs": [145, 598, 1045, 1492]}, "text": {"content": "Minimal / Classic / Powerful / Business", "style": "label"}, "token_refs": ["typography.label"], "source": "측정", "confidence": "높음"},
+      {"z": 9, "type": "text", "x": 145, "y": 694, "w": 280, "h": 110, "style": {"align": "center", "color": "#707070", "repeat": 4}, "text": {"content": "본문", "style": "caption"}, "token_refs": ["typography.caption"], "source": "측정", "confidence": "중간"}
+    ]},
+    {"index": 10, "layout": "L-MEDIA-FULL", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 0, "y": 704, "w": 1920, "h": 376, "style": {"shape": "wave", "fill": "#F9DB2F", "note": "상단만 곡선, 하단 전폭"}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "image", "x": 963, "y": 291, "w": 367, "h": 291, "style": {"radius": 40}, "token_refs": ["effects.radius_photo"], "source": "측정", "confidence": "중간"},
+      {"z": 3, "type": "image", "x": 1426, "y": 570, "w": 379, "h": 328, "style": {"radius": 40, "note": "물결 위로 겹침"}, "token_refs": ["effects.radius_photo"], "source": "측정", "confidence": "중간"},
+      {"z": 4, "type": "text", "x": 150, "y": 123, "w": 700, "h": 62, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Creative project", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 5, "type": "text", "x": 150, "y": 230, "w": 640, "h": 180, "style": {"align": "left", "color": "#707070"}, "text": {"content": "본문", "style": "body"}, "token_refs": ["typography.body"], "source": "측정", "confidence": "중간"},
+      {"z": 6, "type": "shape", "x": 126, "y": 613, "w": 289, "h": 85, "style": {"fill": "#F9DB2F", "radius": 999}, "token_refs": ["colors.primary", "effects.radius_pill"], "source": "측정", "confidence": "높음"},
+      {"z": 7, "type": "text", "x": 126, "y": 636, "w": 289, "h": 36, "style": {"align": "center", "color": "#404040"}, "text": {"content": "Strength", "style": "label"}, "token_refs": ["typography.label"], "source": "측정", "confidence": "높음"}
+    ]},
+    {"index": 11, "layout": "L-DATA", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 6, "y": 6, "w": 441, "h": 231, "style": {"shape": "ellipse_group", "count": 4, "fill": "tint_gradient", "boxes": [[6, 6, 441, 231], [254, 789, 260, 267], [1304, 85, 169, 164], [948, 667, 127, 121]]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "shape", "x": 827, "y": 109, "w": 489, "h": 498, "style": {"shape": "ring", "stroke": "#D9D9D9", "repeat": 3, "boxes": [[827, 109, 489, 498], [1111, 576, 392, 407], [1497, 176, 344, 455]]}, "token_refs": ["colors.rule_grey"], "source": "측정", "confidence": "낮음"},
+      {"z": 3, "type": "shape", "x": 845, "y": 127, "w": 459, "h": 461, "style": {"shape": "arc", "stroke": "#F9DB2F", "stroke_width": 18, "repeat": 3, "boxes": [[845, 127, 459, 461], [1123, 589, 368, 370], [1503, 188, 326, 413]]}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "중간"},
+      {"z": 4, "type": "text", "x": 96, "y": 275, "w": 420, "h": 55, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Company", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 5, "type": "text", "x": 108, "y": 336, "w": 320, "h": 21, "style": {"align": "left", "color": "#404040", "transform": "uppercase", "oblique": true}, "text": {"content": "POWERPOINT TEMPLATE", "style": "kicker"}, "token_refs": ["typography.kicker"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "shape", "x": 96, "y": 400, "w": 120, "h": 8, "style": {"fill": "#F9DB2F"}, "token_refs": ["master.accent_rule"], "source": "추정", "confidence": "중간"},
+      {"z": 7, "type": "text", "x": 950, "y": 310, "w": 240, "h": 50, "style": {"align": "center", "color": "#404040", "size_pt": 28, "weight": 700, "repeat": 3, "exception": true}, "text": {"content": "80% 60% 89%", "style": "exception_kpi"}, "token_refs": [], "source": "측정", "confidence": "중간"},
+      {"z": 8, "type": "text", "x": 950, "y": 380, "w": 240, "h": 60, "style": {"align": "center", "color": "#707070", "repeat": 3}, "text": {"content": "본문", "style": "caption"}, "token_refs": ["typography.caption"], "source": "추정", "confidence": "중간"}
+    ]},
+    {"index": 12, "layout": "L-PANEL-SPLIT", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 658, "y": 0, "w": 1262, "h": 1080, "style": {"shape": "half_round_left", "fill": "#F9DB2F"}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "image", "x": 658, "y": 0, "w": 1262, "h": 1080, "style": {"clip_to": "z1", "overlay": "photo_tint_overlay"}, "token_refs": ["effects.photo_tint_overlay"], "source": "측정", "confidence": "낮음"},
+      {"z": 3, "type": "shape", "x": 109, "y": 164, "w": 211, "h": 206, "style": {"shape": "ellipse", "fill": "#F9DB2F"}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 4, "type": "text", "x": 84, "y": 320, "w": 500, "h": 150, "style": {"align": "left", "color": "#404040", "lines": 2}, "text": {"content": "Creative project", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 5, "type": "text", "x": 810, "y": 242, "w": 500, "h": 48, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Creative project", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "text", "x": 810, "y": 330, "w": 560, "h": 150, "style": {"align": "left", "color": "#707070"}, "text": {"content": "본문", "style": "body"}, "token_refs": ["typography.body"], "source": "측정", "confidence": "중간"}
+    ]},
+    {"index": 13, "layout": "L-MEDIA-FULL", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "image", "x": 126, "y": 61, "w": 1667, "h": 516, "style": {"radius": 40}, "token_refs": ["effects.radius_photo"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "text", "x": 144, "y": 686, "w": 900, "h": 62, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Creative project", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "text", "x": 144, "y": 780, "w": 1200, "h": 90, "style": {"align": "left", "color": "#707070"}, "text": {"content": "본문", "style": "body"}, "token_refs": ["typography.body"], "source": "측정", "confidence": "중간"},
+      {"z": 4, "type": "shape", "x": 1499, "y": 637, "w": 289, "h": 285, "style": {"fill": "#F9DB2F", "radius": 36}, "token_refs": ["colors.primary", "effects.radius_card"], "source": "측정", "confidence": "높음"},
+      {"z": 5, "type": "icon", "x": 1600, "y": 700, "w": 80, "h": 80, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.text_on_primary"], "source": "추정", "confidence": "중간"},
+      {"z": 6, "type": "text", "x": 1499, "y": 820, "w": 289, "h": 36, "style": {"align": "center", "color": "#FFFFFF"}, "text": {"content": "Location", "style": "label"}, "token_refs": ["typography.label", "colors.text_on_primary"], "source": "측정", "confidence": "높음"}
+    ]},
+    {"index": 14, "layout": "L-TEXT-MEDIA", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 18, "y": 6, "w": 459, "h": 237, "style": {"shape": "ellipse_group", "count": 4, "fill": "tint_gradient", "boxes": [[18, 6, 459, 237], [248, 916, 278, 133], [1552, 6, 169, 158], [1666, 843, 115, 140]]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "shape", "x": 175, "y": 194, "w": 610, "h": 637, "style": {"fill": "#FFFFFF", "radius": 48, "shadow": "shadow_card"}, "token_refs": ["colors.surface_float", "effects.shadow_card"], "source": "추정", "confidence": "낮음"},
+      {"z": 3, "type": "image", "x": 193, "y": 212, "w": 574, "h": 601, "style": {"radius": 40}, "token_refs": ["effects.radius_photo"], "source": "측정", "confidence": "높음"},
+      {"z": 4, "type": "text", "x": 936, "y": 290, "w": 700, "h": 55, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Company", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 5, "type": "text", "x": 936, "y": 350, "w": 500, "h": 21, "style": {"align": "left", "color": "#404040", "transform": "uppercase", "oblique": true}, "text": {"content": "POWERPOINT TEMPLATE", "style": "kicker"}, "token_refs": ["typography.kicker"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "shape", "x": 936, "y": 388, "w": 139, "h": 8, "style": {"fill": "#F9DB2F"}, "token_refs": ["master.accent_rule"], "source": "측정", "confidence": "높음"},
+      {"z": 7, "type": "shape", "x": 942, "y": 516, "w": 767, "h": 291, "style": {"fill": "#F9DB2F", "radius": 36}, "token_refs": ["colors.primary", "effects.radius_card"], "source": "측정", "confidence": "높음"},
+      {"z": 8, "type": "text", "x": 990, "y": 564, "w": 671, "h": 195, "style": {"align": "left", "color": "#FFFFFF"}, "text": {"content": "본문", "style": "body"}, "token_refs": ["typography.body", "colors.text_on_primary"], "source": "측정", "confidence": "높음"}
+    ]},
+    {"index": 15, "layout": "L-DATA", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 604, "y": 12, "w": 217, "h": 218, "style": {"shape": "ellipse_group", "count": 4, "fill": "tint_gradient", "boxes": [[604, 12, 217, 218], [1522, 6, 254, 109], [6, 734, 66, 218], [356, 498, 217, 42]]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "text", "x": 646, "y": 97, "w": 628, "h": 73, "style": {"align": "center", "color": "#404040"}, "text": {"content": "Creative project", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "shape", "x": 163, "y": 309, "w": 622, "h": 607, "style": {"fill": "#FFFFFF", "radius": 48, "shadow": "shadow_card"}, "token_refs": ["colors.surface_float", "effects.shadow_card"], "source": "추정", "confidence": "낮음"},
+      {"z": 4, "type": "shape", "x": 175, "y": 328, "w": 598, "h": 558, "style": {"fill": "#F9DB2F", "radius": 36}, "token_refs": ["colors.primary", "effects.radius_card"], "source": "측정", "confidence": "높음"},
+      {"z": 5, "type": "text", "x": 223, "y": 376, "w": 502, "h": 36, "style": {"align": "left", "color": "#FFFFFF"}, "text": {"content": "Creative", "style": "label"}, "token_refs": ["typography.label", "colors.text_on_primary"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "text", "x": 223, "y": 440, "w": 502, "h": 180, "style": {"align": "left", "color": "#FFFFFF"}, "text": {"content": "본문", "style": "body"}, "token_refs": ["typography.body", "colors.text_on_primary"], "source": "측정", "confidence": "중간"},
+      {"z": 7, "type": "chart", "x": 906, "y": 364, "w": 1008, "h": 522, "style": {"kind": "column", "bar_width": 42, "pitch": 72, "fill": "#F9DB2F", "count": 12}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "중간"},
+      {"z": 8, "type": "text", "x": 906, "y": 340, "w": 1008, "h": 20, "style": {"align": "center", "color": "#A2A2A2", "size_pt": 8, "exception": true}, "text": {"content": "막대 수치", "style": "exception_chart"}, "token_refs": ["colors.text_muted"], "source": "측정", "confidence": "중간"},
+      {"z": 9, "type": "text", "x": 906, "y": 900, "w": 1008, "h": 20, "style": {"align": "center", "color": "#A2A2A2", "size_pt": 8, "exception": true}, "text": {"content": "월 라벨", "style": "exception_chart"}, "token_refs": ["colors.text_muted"], "source": "추정", "confidence": "중간"}
+    ]},
+    {"index": 16, "layout": "L-NUP", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 608, "y": 12, "w": 223, "h": 218, "style": {"shape": "ellipse", "fill": "tint_gradient"}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "text", "x": 650, "y": 97, "w": 620, "h": 73, "style": {"align": "center", "color": "#404040"}, "text": {"content": "Creative project", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "line", "x": 540, "y": 500, "w": 300, "h": 2, "style": {"stroke": "#F9DB2F", "repeat": 2, "xs": [540, 1100]}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "중간"},
+      {"z": 4, "type": "shape", "x": 289, "y": 388, "w": 230, "h": 230, "style": {"shape": "ellipse", "fill": "#FFFFFF", "shadow": "shadow_float", "repeat": 2, "xs": [289, 846]}, "token_refs": ["colors.surface_float", "effects.shadow_float"], "source": "측정", "confidence": "중간"},
+      {"z": 5, "type": "shape", "x": 1384, "y": 328, "w": 343, "h": 346, "style": {"shape": "ellipse", "fill": "#F9DB2F", "note": "세 번째 항목만 강조·확대"}, "token_refs": ["colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "icon", "x": 360, "y": 460, "w": 70, "h": 70, "style": {"repeat": 3, "fills": ["#F9DB2F", "#F9DB2F", "#FFFFFF"]}, "token_refs": ["colors.primary", "colors.text_on_primary"], "source": "추정", "confidence": "중간"},
+      {"z": 7, "type": "text", "x": 271, "y": 716, "w": 193, "h": 36, "style": {"align": "center", "color": "#F9DB2F", "repeat": 3, "xs": [271, 855, 1463]}, "text": {"content": "Creative", "style": "label"}, "token_refs": ["typography.label", "colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 8, "type": "text", "x": 230, "y": 780, "w": 280, "h": 120, "style": {"align": "center", "color": "#707070", "repeat": 3}, "text": {"content": "본문", "style": "caption"}, "token_refs": ["typography.caption"], "source": "추정", "confidence": "중간"}
+    ]},
+    {"index": 17, "layout": "L-TEXT-MEDIA", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 66, "y": 91, "w": 984, "h": 880, "style": {"shape": "ellipse_group", "count": 3, "fill": "tint_gradient", "boxes": [[66, 91, 984, 880], [1600, 6, 314, 176], [1515, 843, 151, 133]]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "shape", "x": 163, "y": 261, "w": 791, "h": 546, "style": {"fill": "#F9DB2F", "radius": 36}, "token_refs": ["colors.primary", "effects.radius_card"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "text", "x": 278, "y": 376, "w": 284, "h": 55, "style": {"align": "left", "color": "#FFFFFF"}, "text": {"content": "SERVICE", "style": "num_badge"}, "token_refs": ["typography.num_badge", "colors.text_on_primary"], "source": "측정", "confidence": "중간"},
+      {"z": 4, "type": "text", "x": 302, "y": 498, "w": 272, "h": 55, "style": {"align": "left", "color": "#FFFFFF", "transform": "uppercase", "oblique": true}, "text": {"content": "POWERPOINT TEMPLATE", "style": "kicker"}, "token_refs": ["typography.kicker", "colors.text_on_primary"], "source": "측정", "confidence": "중간"},
+      {"z": 5, "type": "shape", "x": 718, "y": 661, "w": 66, "h": 66, "style": {"shape": "ellipse", "fill": "#FFFFFF"}, "token_refs": ["colors.surface_float"], "source": "측정", "confidence": "중간"},
+      {"z": 6, "type": "shape", "x": 1030, "y": 300, "w": 420, "h": 100, "style": {"fill": "#FFFFFF", "shadow": "shadow_card", "note": "선택 상태 항목만"}, "token_refs": ["colors.surface_float", "effects.shadow_card"], "source": "측정", "confidence": "중간"},
+      {"z": 7, "type": "text", "x": 1085, "y": 190, "w": 400, "h": 36, "style": {"align": "left", "color": "#404040", "repeat": 3, "ys": [190, 324, 453]}, "text": {"content": "Design / Consulting / Redesign", "style": "label"}, "token_refs": ["typography.label"], "source": "측정", "confidence": "높음"}
+    ]},
+    {"index": 18, "layout": "L-MEDIA-FULL", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 115, "y": 6, "w": 386, "h": 115, "style": {"shape": "ellipse_group", "count": 3, "fill": "tint_gradient", "boxes": [[248, 771, 260, 273], [115, 6, 386, 115], [1703, 30, 181, 133]]}, "token_refs": ["effects.tint_gradient"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "image", "x": 1032, "y": 6, "w": 386, "h": 431, "style": {"radius": 40, "mosaic": 4, "boxes": [[1032, 6, 386, 431], [1032, 504, 386, 443], [1479, 771, 368, 285], [1612, 224, 235, 346]]}, "token_refs": ["effects.radius_photo"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "text", "x": 163, "y": 290, "w": 500, "h": 55, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Layout", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 4, "type": "text", "x": 163, "y": 352, "w": 420, "h": 21, "style": {"align": "left", "color": "#404040", "transform": "uppercase", "oblique": true}, "text": {"content": "POWERPOINT TEMPLATE", "style": "kicker"}, "token_refs": ["typography.kicker"], "source": "측정", "confidence": "높음"},
+      {"z": 5, "type": "shape", "x": 163, "y": 473, "w": 120, "h": 8, "style": {"fill": "#F9DB2F"}, "token_refs": ["master.accent_rule"], "source": "측정", "confidence": "높음"},
+      {"z": 6, "type": "text", "x": 157, "y": 558, "w": 199, "h": 36, "style": {"align": "left", "color": "#F9DB2F"}, "text": {"content": "Creative", "style": "label"}, "token_refs": ["typography.label", "colors.primary"], "source": "측정", "confidence": "높음"},
+      {"z": 7, "type": "text", "x": 157, "y": 620, "w": 420, "h": 130, "style": {"align": "left", "color": "#707070"}, "text": {"content": "본문", "style": "body"}, "token_refs": ["typography.body"], "source": "측정", "confidence": "중간"}
+    ]},
+    {"index": 19, "layout": "L-DATA", "layers": [
+      {"z": 0, "type": "shape", "x": 0, "y": 0, "w": 1920, "h": 1080, "style": {"fill": "#FFFFFF"}, "token_refs": ["colors.background"], "source": "측정", "confidence": "높음"},
+      {"z": 1, "type": "shape", "x": 1095, "y": 91, "w": 728, "h": 953, "style": {"fill": "#F9DB2F", "radius": 36}, "token_refs": ["colors.primary", "effects.radius_card"], "source": "측정", "confidence": "높음"},
+      {"z": 2, "type": "text", "x": 144, "y": 117, "w": 500, "h": 55, "style": {"align": "left", "color": "#404040"}, "text": {"content": "Company", "style": "h2_page"}, "token_refs": ["typography.h2_page"], "source": "측정", "confidence": "높음"},
+      {"z": 3, "type": "text", "x": 144, "y": 180, "w": 420, "h": 21, "style": {"align": "left", "color": "#404040", "transform": "uppercase", "oblique": true}, "text": {"content": "POWERPOINT TEMPLATE", "style": "kicker"}, "token_refs": ["typography.kicker"], "source": "측정", "confidence": "높음"},
+      {"z": 4, "type": "shape", "x": 144, "y": 230, "w": 120, "h": 8, "style": {"fill": "#F9DB2F"}, "token_refs": ["master.accent_rule"], "source": "추정", "confidence": "중간"},
+      {"z": 5, "type": "chart", "x": 295, "y": 510, "w": 536, "h": 278, "style": {"kind": "bar_grouped", "bar_height": 18, "series": [{"fill": "#F9DB2F", "ys": [510, 589, 673, 752], "ws": [343, 217, 536, 289]}, {"fill": "#595959", "ys": [522, 601, 686, 764]}]}, "token_refs": ["colors.primary", "colors.chart_secondary"], "source": "측정", "confidence": "중간"},
+      {"z": 6, "type": "text", "x": 150, "y": 505, "w": 130, "h": 24, "style": {"align": "right", "color": "#A2A2A2", "size_pt": 8, "repeat": 4, "exception": true}, "text": {"content": "축 라벨", "style": "exception_chart"}, "token_refs": ["colors.text_muted"], "source": "측정", "confidence": "중간"},
+      {"z": 7, "type": "text", "x": 640, "y": 880, "w": 300, "h": 24, "style": {"align": "center", "color": "#A2A2A2", "size_pt": 8, "exception": true}, "text": {"content": "Series 1 / Series 2", "style": "exception_chart"}, "token_refs": ["colors.text_muted"], "source": "측정", "confidence": "중간"},
+      {"z": 8, "type": "shape", "x": 1186, "y": 194, "w": 126, "h": 126, "style": {"shape": "ellipse", "fill": "#FFFFFF", "shadow": "shadow_float", "repeat": 2, "ys": [194, 625]}, "token_refs": ["colors.surface_float", "effects.shadow_float"], "source": "측정", "confidence": "중간"},
+      {"z": 9, "type": "text", "x": 1204, "y": 382, "w": 500, "h": 36, "style": {"align": "left", "color": "#FFFFFF", "repeat": 2, "ys": [382, 810]}, "text": {"content": "Strength", "style": "label"}, "token_refs": ["typography.label", "colors.text_on_primary"], "source": "측정", "confidence": "높음"},
+      {"z": 10, "type": "text", "x": 1204, "y": 440, "w": 500, "h": 120, "style": {"align": "left", "color": "#FFFFFF", "repeat": 2, "ys": [440, 868]}, "text": {"content": "본문", "style": "caption"}, "token_refs": ["typography.caption", "colors.text_on_primary"], "source": "측정", "confidence": "중간"}
+    ]}
+  ],
+  "unresolved": [
+    {"item": "font_family", "value": "Montserrat", "alternative": "Poppins", "confidence": "중간", "how_to_resolve": "원본 .pptx 필요"},
+    {"item": "shadow_float / shadow_card 수치", "value": "0 8px 24px rgba(0,0,0,.10) / 0 12px 32px rgba(0,0,0,.08)", "confidence": "낮음", "how_to_resolve": "원본 .pptx 필요"},
+    {"item": "radius_photo", "value": 40, "confidence": "중간", "how_to_resolve": "썸네일 해상도 한계(318px 폭)"},
+    {"item": "radius_frame", "value": 48, "confidence": "낮음", "how_to_resolve": "썸네일 해상도 한계"},
+    {"item": "rule_grey", "value": "#D9D9D9", "confidence": "낮음", "how_to_resolve": "선 두께 1~2px로 JPEG에서 뭉개짐"},
+    {"item": "chart_secondary", "value": "#595959", "confidence": "중간", "how_to_resolve": "19번 장표 막대 재측정"},
+    {"item": "text_body", "value": "#707070", "confidence": "중간", "how_to_resolve": "소형 텍스트 안티앨리어싱"},
+    {"item": "tint_gradient.angle_deg", "value": 135, "confidence": "낮음", "how_to_resolve": "방향만 측정(밝은 좌상 → 짙은 우하)"},
+    {"item": "photo_tint_overlay", "value": "multiply 0.78", "confidence": "낮음", "how_to_resolve": "duotone 가능성 있음"},
+    {"item": "grid.margin.bottom", "value": 120, "confidence": "중간", "how_to_resolve": "바닥 기준 요소 부족"},
+    {"item": "slide_count", "value": 19, "confidence": "중간", "how_to_resolve": "미리보기 시트 하단 7행이 잘려 있어 최소 1장 이상 미확인"},
+    {"item": "본문 문안", "value": "전부 더미 텍스트", "confidence": "높음", "how_to_resolve": "원본이 Lorem 수준이라 문안 규칙은 추출 불가"}
+  ]
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="cyb-master" data-pptx-master-name="Creative Yellow Blob" data-pptx-layout="06_stat" data-pptx-layout-name="Before After Stat">
+  <!-- Creative Yellow Blob — 06 Stat. Before/after figures with proportional primary bars. -->
+
+  <defs>
+    <linearGradient id="tint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9DB"/>
+      <stop offset="1" stop-color="#FCF1AF"/>
+    </linearGradient>
+  </defs>
+
+  <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <g id="decor-tint">
+    <ellipse cx="1240" cy="60" rx="92" ry="80" fill="url(#tint)"/>
+    <ellipse cx="120" cy="712" rx="104" ry="56" fill="url(#tint)"/>
+  </g>
+
+  <g id="header">
+    <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="96 80 900 64">
+      <text id="title-carrier" data-pptx-placeholder-carrier="true" x="96" y="128"
+            font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
+            font-size="48" letter-spacing="-0.24"
+            fill="#404040">{{TITLE}}</text>
+    </g>
+    <rect id="accent-rule" x="96" y="155" width="80" height="5" fill="#F9DB2F"/>
+    <text id="governing" x="96" y="212"
+          font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif"
+          font-size="32" fill="#404040"
+          data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="2">{{GOVERNING}}</text>
+  </g>
+
+  <g id="stat" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="96 270 1088 330">
+    <text x="96" y="330" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#A2A2A2">{{BEFORE_LABEL}}</text>
+    <text x="96" y="412" font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="80" fill="#A2A2A2">{{BEFORE_VALUE}}</text>
+    <rect x="96" y="440" width="300" height="28" rx="14" fill="#EDEDED"/>
+
+    <text x="700" y="330" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#404040">{{AFTER_LABEL}}</text>
+    <text x="700" y="412" font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="80" fill="#404040">{{AFTER_VALUE}}</text>
+    <rect x="700" y="440" width="484" height="28" rx="14" fill="#F9DB2F"/>
+
+    <text x="96" y="530" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#707070">{{NOTE_1}}</text>
+    <text x="96" y="568" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#707070">{{NOTE_2}}</text>
+  </g>
+
+  <g id="source-slot">
+    <text x="96" y="664" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#A2A2A2">{{SOURCE}}</text>
+  </g>
+</svg>

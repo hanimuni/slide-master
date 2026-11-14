@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="cyb-master" data-pptx-master-name="Creative Yellow Blob" data-pptx-layout="02_toc" data-pptx-layout-name="Contents">
+  <!-- Creative Yellow Blob — 02 Contents. Centred title on a tint disc; 2x2 numbered items. -->
+
+  <defs>
+    <linearGradient id="tint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9DB"/>
+      <stop offset="1" stop-color="#FCF1AF"/>
+    </linearGradient>
+  </defs>
+
+  <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <g id="decor-tint">
+    <ellipse cx="483" cy="111" rx="48" ry="55" fill="url(#tint)"/>
+    <ellipse cx="80" cy="500" rx="38" ry="44" fill="url(#tint)"/>
+    <ellipse cx="1232" cy="248" rx="48" ry="42" fill="url(#tint)"/>
+    <ellipse cx="300" cy="716" rx="86" ry="60" fill="url(#tint)"/>
+  </g>
+
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="340 80 600 72">
+    <text id="title-carrier" data-pptx-placeholder-carrier="true" x="640" y="128" text-anchor="middle"
+          font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
+          font-size="48" letter-spacing="-0.24"
+          fill="#404040">{{TITLE}}</text>
+  </g>
+
+  <g id="toc-items" data-pptx-placeholder="body" data-pptx-placeholder-idx="2" data-pptx-placeholder-bounds="96 240 1088 400">
+    <g id="toc-1">
+      <ellipse cx="122" cy="280" rx="34" ry="34" fill="url(#tint)"/>
+      <text x="96" y="296" font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="48" fill="#404040">{{NUM_1}}</text>
+      <text x="176" y="292" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="27" fill="#404040">{{LABEL_1}}</text>
+      <text x="176" y="332" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#707070">{{DESC_1}}</text>
+    </g>
+    <g id="toc-2">
+      <ellipse cx="698" cy="280" rx="34" ry="34" fill="url(#tint)"/>
+      <text x="672" y="296" font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="48" fill="#404040">{{NUM_2}}</text>
+      <text x="752" y="292" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="27" fill="#404040">{{LABEL_2}}</text>
+      <text x="752" y="332" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#707070">{{DESC_2}}</text>
+    </g>
+    <g id="toc-3">
+      <ellipse cx="122" cy="484" rx="34" ry="34" fill="url(#tint)"/>
+      <text x="96" y="500" font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="48" fill="#404040">{{NUM_3}}</text>
+      <text x="176" y="496" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="27" fill="#404040">{{LABEL_3}}</text>
+      <text x="176" y="536" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#707070">{{DESC_3}}</text>
+    </g>
+    <g id="toc-4">
+      <ellipse cx="698" cy="484" rx="34" ry="34" fill="url(#tint)"/>
+      <text x="672" y="500" font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="48" fill="#404040">{{NUM_4}}</text>
+      <text x="752" y="496" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="27" fill="#404040">{{LABEL_4}}</text>
+      <text x="752" y="536" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#707070">{{DESC_4}}</text>
+    </g>
+  </g>
+</svg>

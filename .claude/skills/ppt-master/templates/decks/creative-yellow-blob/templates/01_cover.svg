@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="cyb-master" data-pptx-master-name="Creative Yellow Blob" data-pptx-layout="01_cover" data-pptx-layout-name="Cover">
+  <!-- Creative Yellow Blob — 01 Cover. Large organic blob bleeds off right+bottom; title sits at the left third. -->
+
+  <defs>
+    <linearGradient id="tint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9DB"/>
+      <stop offset="1" stop-color="#FCF1AF"/>
+    </linearGradient>
+    <filter id="float" x="-60%" y="-60%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000000" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <g id="decor-tint">
+    <path d="M 1280,0 L 900,0 C 820,90 870,180 905,260 C 940,340 830,390 760,470 C 700,540 740,620 820,720 L 1280,720 Z" fill="url(#tint)"/>
+    <ellipse cx="77" cy="311" rx="76" ry="153" fill="url(#tint)"/>
+    <ellipse cx="501" cy="719" rx="87" ry="84" fill="url(#tint)"/>
+  </g>
+
+  <g id="decor-float">
+    <circle cx="1014" cy="356" r="55" fill="#FFFFFF" filter="url(#float)"/>
+    <circle cx="950" cy="652" r="27" fill="#FFFFFF" filter="url(#float)"/>
+  </g>
+
+  <circle id="accent-dot" cx="843" cy="75" r="24" fill="#F9DB2F"/>
+
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="255 238 760 96">
+    <text id="title-carrier" data-pptx-placeholder-carrier="true" x="255" y="295"
+          font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
+          font-size="72" letter-spacing="-0.7"
+          fill="#404040">{{TITLE}}</text>
+  </g>
+
+  <g id="kicker-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="2" data-pptx-placeholder-bounds="254 329 760 26">
+    <text id="kicker-carrier" data-pptx-placeholder-carrier="true" x="254" y="345"
+          font-family="Pretendard, 'Malgun Gothic', sans-serif"
+          font-size="19" letter-spacing="4.75"
+          fill="#404040">{{KICKER}}</text>
+  </g>
+
+  <g id="body-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="254 404 560 80">
+    <text x="254" y="432" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#707070">{{BODY_1}}</text>
+    <text x="254" y="470" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#707070">{{BODY_2}}</text>
+  </g>
+</svg>

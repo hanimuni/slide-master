@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="cyb-master" data-pptx-master-name="Creative Yellow Blob" data-pptx-layout="04_text_media" data-pptx-layout-name="Text and Media">
+  <!-- Creative Yellow Blob — 04 Text + Media. Title/rule/body left inside a primary card; circular media right. -->
+
+  <defs>
+    <linearGradient id="tint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9DB"/>
+      <stop offset="1" stop-color="#FCF1AF"/>
+    </linearGradient>
+    <pattern id="mediaph" patternUnits="userSpaceOnUse" width="24" height="24" patternTransform="rotate(45)">
+      <rect width="24" height="24" fill="#FFF9DB"/>
+      <rect width="12" height="24" fill="#FCF1AF"/>
+    </pattern>
+    <filter id="float" x="-60%" y="-60%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000000" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <g id="decor-tint">
+    <ellipse cx="40" cy="36" rx="78" ry="82" fill="url(#tint)"/>
+    <ellipse cx="279" cy="716" rx="86" ry="42" fill="url(#tint)"/>
+    <ellipse cx="906" cy="112" rx="40" ry="40" fill="url(#tint)"/>
+  </g>
+
+  <g id="header">
+    <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="96 80 760 64">
+      <text id="title-carrier" data-pptx-placeholder-carrier="true" x="96" y="128"
+            font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
+            font-size="48" letter-spacing="-0.24"
+            fill="#404040">{{TITLE}}</text>
+    </g>
+    <rect id="accent-rule" x="96" y="155" width="80" height="5" fill="#F9DB2F"/>
+    <text id="governing" x="96" y="212"
+          font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif"
+          font-size="32" fill="#404040"
+          data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="2">{{GOVERNING}}</text>
+  </g>
+
+  <g id="body-card" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="96 290 578 174">
+    <rect x="96" y="290" width="578" height="174" rx="24" fill="#F9DB2F"/>
+    <text x="128" y="340" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#404040">{{BODY_1}}</text>
+    <text x="128" y="378" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#404040">{{BODY_2}}</text>
+    <text x="128" y="416" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#404040">{{BODY_3}}</text>
+  </g>
+
+  <g id="media-slot">
+    <circle id="media-1" cx="945" cy="415" r="121" fill="url(#mediaph)" data-pptx-placeholder="picture" data-pptx-placeholder-idx="4"/>
+    <circle cx="1052" cy="320" r="36" fill="#F9DB2F"/>
+    <circle cx="828" cy="520" r="22" fill="#FFFFFF" filter="url(#float)"/>
+  </g>
+
+  <g id="caption-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="5" data-pptx-placeholder-bounds="96 500 578 60">
+    <text x="96" y="522" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#A2A2A2">{{CAPTION}}</text>
+  </g>
+</svg>

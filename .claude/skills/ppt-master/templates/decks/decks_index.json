@@ -10,6 +10,12 @@
       "delivery_purpose": "balanced"
     }
   },
+  "creative-yellow-blob": {
+    "summary": "흰 바탕 · 단색 노랑 강조 · 유기적 블롭 장식 — 창의 프로젝트 제안, 브랜드/서비스 소개, 밝고 가벼운 성과 보고",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#F9DB2F"
+  },
   "growup": {
     "summary": "GrowUp 도입제안서 스타일 — 사내 서비스/앱 도입 제안, 제품 소개, 파일럿 성과 보고, 따뜻한 베이지 위 보라 시그니처",
     "canvas_format": "ppt169",

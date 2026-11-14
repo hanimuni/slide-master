@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="cyb-master" data-pptx-master-name="Creative Yellow Blob" data-pptx-layout="05_nup" data-pptx-layout-name="Three Up">
+  <!-- Creative Yellow Blob — 05 N-up. Centred title on a tint disc; three symmetric cards, the middle one lifted. -->
+
+  <defs>
+    <linearGradient id="tint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9DB"/>
+      <stop offset="1" stop-color="#FCF1AF"/>
+    </linearGradient>
+    <filter id="float" x="-60%" y="-60%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000000" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <g id="decor-tint">
+    <ellipse cx="438" cy="105" rx="68" ry="73" fill="url(#tint)"/>
+    <ellipse cx="60" cy="690" rx="88" ry="60" fill="url(#tint)"/>
+    <ellipse cx="1244" cy="300" rx="52" ry="58" fill="url(#tint)"/>
+  </g>
+
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="340 80 600 64">
+    <text id="title-carrier" data-pptx-placeholder-carrier="true" x="640" y="128" text-anchor="middle"
+          font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
+          font-size="48" letter-spacing="-0.24"
+          fill="#404040">{{TITLE}}</text>
+  </g>
+
+  <text id="governing" x="640" y="186" text-anchor="middle"
+        font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif"
+        font-size="32" fill="#404040"
+        data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="2">{{GOVERNING}}</text>
+
+  <g id="nup" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="96 250 1088 390">
+    <g id="item-1">
+      <circle cx="260" cy="318" r="56" fill="#F9DB2F"/>
+      <text x="260" y="332" text-anchor="middle" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="37" fill="#404040">{{NUM_1}}</text>
+      <text x="260" y="430" text-anchor="middle" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="27" fill="#404040">{{LABEL_1}}</text>
+      <text x="260" y="476" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#707070">{{DESC_1A}}</text>
+      <text x="260" y="506" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#707070">{{DESC_1B}}</text>
+    </g>
+    <g id="item-2">
+      <circle cx="640" cy="318" r="56" fill="#FFFFFF" filter="url(#float)"/>
+      <circle cx="640" cy="318" r="46" fill="#F9DB2F"/>
+      <text x="640" y="332" text-anchor="middle" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="37" fill="#404040">{{NUM_2}}</text>
+      <text x="640" y="430" text-anchor="middle" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="27" fill="#404040">{{LABEL_2}}</text>
+      <text x="640" y="476" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#707070">{{DESC_2A}}</text>
+      <text x="640" y="506" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#707070">{{DESC_2B}}</text>
+    </g>
+    <g id="item-3">
+      <circle cx="1020" cy="318" r="56" fill="#F9DB2F"/>
+      <text x="1020" y="332" text-anchor="middle" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="37" fill="#404040">{{NUM_3}}</text>
+      <text x="1020" y="430" text-anchor="middle" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="27" fill="#404040">{{LABEL_3}}</text>
+      <text x="1020" y="476" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#707070">{{DESC_3A}}</text>
+      <text x="1020" y="506" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#707070">{{DESC_3B}}</text>
+    </g>
+  </g>
+</svg>
