@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="rpe-master" data-pptx-master-name="Red Pin Editorial" data-pptx-layout="08_closing" data-pptx-layout-name="Closing">
+  <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="accent-rule" x1="565" y1="392" x2="715" y2="392" stroke="#E60023" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="counter-track" x1="75" y1="652" x2="1205" y2="652" stroke="#DADAD3" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="counter-fill" x1="75" y1="652" x2="640" y2="652" stroke="#E60023" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="word-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="75 196 1130 180">
+    <text id="word-slot-carrier" data-pptx-placeholder-carrier="true" x="640" y="340" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="133" fill="#E60023" text-anchor="middle" letter-spacing="-1.2">{{WORD}}</text>
+  </g>
+  <g id="message-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 420 1130 44">
+    <text id="message-slot-carrier" data-pptx-placeholder-carrier="true" x="640" y="452" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="33" fill="#000000" text-anchor="middle">{{MESSAGE}}</text>
+  </g>
+  <g id="contact-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 500 1130 30">
+    <text id="contact-slot-carrier" data-pptx-placeholder-carrier="true" x="640" y="524" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="19" fill="#62625B" text-anchor="middle">{{CONTACT_1}}</text>
+  </g>
+  <g id="contact2-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 532 1130 30">
+    <text id="contact2-slot-carrier" data-pptx-placeholder-carrier="true" x="640" y="556" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="19" fill="#62625B" text-anchor="middle">{{CONTACT_2}}</text>
+  </g>
+  <g id="counter-label-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 612 560 26">
+    <text id="counter-label-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="632" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="19" fill="#62625B">{{COUNTER_LABEL}}</text>
+  </g>
+  <g id="counter-value-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="805 606 400 40">
+    <text id="counter-value-slot-carrier" data-pptx-placeholder-carrier="true" x="1205" y="636" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="33" fill="#000000" text-anchor="end">{{COUNTER_VALUE}}</text>
+  </g>
+</svg>

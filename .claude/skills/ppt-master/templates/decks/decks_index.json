@@ -60,5 +60,11 @@
       "visual_style": "data-journalism",
       "delivery_purpose": "balanced"
     }
+  },
+  "red-pin-editorial": {
+    "summary": "흰 지면 · 빨강 한 곳 · 사진이 주인공인 편집형 — 대국민 정책 발표, 사업 소개, 사진이 있는 성과 보고",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#E60023"
   }
 }

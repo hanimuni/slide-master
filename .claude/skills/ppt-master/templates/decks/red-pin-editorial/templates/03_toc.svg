@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="rpe-master" data-pptx-master-name="Red Pin Editorial" data-pptx-layout="03_toc" data-pptx-layout-name="Contents">
+  <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="chip-1" x="765" y="37" width="104" height="29" rx="14.5" fill="#000000" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="chip-2" x="877" y="37" width="104" height="29" rx="14.5" fill="#F6F6F3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="chip-3" x="989" y="37" width="104" height="29" rx="14.5" fill="#F6F6F3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="chip-4" x="1101" y="37" width="104" height="29" rx="14.5" fill="#F6F6F3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="footer-rule" x1="75" y1="675" x2="1205" y2="675" stroke="#DADAD3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="portrait-ring" cx="980" cy="340" r="236" fill="none" stroke="#DADAD3" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="portrait-plate" cx="980" cy="340" r="220" fill="#E5E5E0" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-badge-1" x="268" y="288" width="30" height="30" rx="8" fill="#262622" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-no-1" x="283" y="309" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">01</text>
+  <line id="toc-rule-1" x1="75" y1="350" x2="298" y2="350" stroke="#DADAD3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-badge-2" x="591" y="288" width="30" height="30" rx="8" fill="#262622" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-no-2" x="606" y="309" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">02</text>
+  <line id="toc-rule-2" x1="398" y1="350" x2="621" y2="350" stroke="#DADAD3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-badge-3" x="268" y="378" width="30" height="30" rx="8" fill="#262622" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-no-3" x="283" y="399" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">03</text>
+  <line id="toc-rule-3" x1="75" y1="440" x2="298" y2="440" stroke="#DADAD3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-badge-4" x="591" y="378" width="30" height="30" rx="8" fill="#262622" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-no-4" x="606" y="399" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">04</text>
+  <line id="toc-rule-4" x1="398" y1="440" x2="621" y2="440" stroke="#DADAD3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-badge-5" x="268" y="468" width="30" height="30" rx="8" fill="#262622" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-no-5" x="283" y="489" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">05</text>
+  <line id="toc-rule-5" x1="75" y1="530" x2="298" y2="530" stroke="#DADAD3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-badge-6" x="591" y="468" width="30" height="30" rx="8" fill="#E60023" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-no-6" x="606" y="489" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">06</text>
+  <line id="toc-rule-6" x1="398" y1="530" x2="621" y2="530" stroke="#DADAD3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="wordmark-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 30 300 26">
+    <text id="wordmark-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="54" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="17" fill="#E60023" letter-spacing="-0.3">{{WORDMARK}}</text>
+  </g>
+  <g id="nav-1-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="765 37 104 29">
+    <text id="nav-1-slot-carrier" data-pptx-placeholder-carrier="true" x="817" y="57" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">{{NAV_1}}</text>
+  </g>
+  <g id="nav-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="877 37 104 29">
+    <text id="nav-2-slot-carrier" data-pptx-placeholder-carrier="true" x="929" y="57" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B" text-anchor="middle">{{NAV_2}}</text>
+  </g>
+  <g id="nav-3-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="989 37 104 29">
+    <text id="nav-3-slot-carrier" data-pptx-placeholder-carrier="true" x="1041" y="57" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B" text-anchor="middle">{{NAV_3}}</text>
+  </g>
+  <g id="nav-4-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="1101 37 104 29">
+    <text id="nav-4-slot-carrier" data-pptx-placeholder-carrier="true" x="1153" y="57" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B" text-anchor="middle">{{NAV_4}}</text>
+  </g>
+  <g id="footer-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 676 560 22">
+    <text id="footer-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="690" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14" fill="#62625B">{{FOOTER}}</text>
+  </g>
+  <g id="page-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="1045 676 160 22">
+    <text id="page-slot-carrier" data-pptx-placeholder-carrier="true" x="1205" y="690" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14" fill="#62625B" text-anchor="end">{{PAGE}}</text>
+  </g>
+  <g id="photo-slot" data-pptx-placeholder="picture" data-pptx-placeholder-bounds="760 120 440 440">
+    <image id="photo-slot-carrier" data-pptx-placeholder-carrier="true" href="../images/{{IMAGE_PORTRAIT}}" x="760" y="120" width="440" height="440" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="75 96 540 56">
+    <text id="title-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="140" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="52" fill="#000000" letter-spacing="-1.2">{{TITLE_1}}</text>
+  </g>
+  <g id="title2-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 152 540 56">
+    <text id="title2-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="196" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="52" fill="#000000" letter-spacing="-1.2">{{TITLE_2}}</text>
+  </g>
+  <g id="lead-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 216 560 26">
+    <text id="lead-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="236" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="19" fill="#62625B">{{LEAD}}</text>
+  </g>
+  <g id="item-1-head-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 288 190 24">
+    <text id="item-1-head-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="306" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="21" fill="#000000">{{ITEM_1_HEAD}}</text>
+  </g>
+  <g id="item-1-sub-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 314 190 20">
+    <text id="item-1-sub-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="330" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B">{{ITEM_1_SUB}}</text>
+  </g>
+  <g id="item-2-head-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="398 288 190 24">
+    <text id="item-2-head-slot-carrier" data-pptx-placeholder-carrier="true" x="398" y="306" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="21" fill="#000000">{{ITEM_2_HEAD}}</text>
+  </g>
+  <g id="item-2-sub-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="398 314 190 20">
+    <text id="item-2-sub-slot-carrier" data-pptx-placeholder-carrier="true" x="398" y="330" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B">{{ITEM_2_SUB}}</text>
+  </g>
+  <g id="item-3-head-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 378 190 24">
+    <text id="item-3-head-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="396" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="21" fill="#000000">{{ITEM_3_HEAD}}</text>
+  </g>
+  <g id="item-3-sub-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 404 190 20">
+    <text id="item-3-sub-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="420" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B">{{ITEM_3_SUB}}</text>
+  </g>
+  <g id="item-4-head-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="398 378 190 24">
+    <text id="item-4-head-slot-carrier" data-pptx-placeholder-carrier="true" x="398" y="396" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="21" fill="#000000">{{ITEM_4_HEAD}}</text>
+  </g>
+  <g id="item-4-sub-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="398 404 190 20">
+    <text id="item-4-sub-slot-carrier" data-pptx-placeholder-carrier="true" x="398" y="420" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B">{{ITEM_4_SUB}}</text>
+  </g>
+  <g id="item-5-head-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 468 190 24">
+    <text id="item-5-head-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="486" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="21" fill="#000000">{{ITEM_5_HEAD}}</text>
+  </g>
+  <g id="item-5-sub-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 494 190 20">
+    <text id="item-5-sub-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="510" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B">{{ITEM_5_SUB}}</text>
+  </g>
+  <g id="item-6-head-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="398 468 190 24">
+    <text id="item-6-head-slot-carrier" data-pptx-placeholder-carrier="true" x="398" y="486" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="21" fill="#000000">{{ITEM_6_HEAD}}</text>
+  </g>
+  <g id="item-6-sub-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="398 494 190 20">
+    <text id="item-6-sub-slot-carrier" data-pptx-placeholder-carrier="true" x="398" y="510" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B">{{ITEM_6_SUB}}</text>
+  </g>
+</svg>

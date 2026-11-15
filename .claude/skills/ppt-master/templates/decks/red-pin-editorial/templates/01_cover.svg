@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="rpe-master" data-pptx-master-name="Red Pin Editorial" data-pptx-layout="01_cover" data-pptx-layout-name="Cover">
+  <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="photo-plate" x="666" y="0" width="614" height="720" fill="#E5E5E0" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="photo-slot" data-pptx-placeholder="picture" data-pptx-placeholder-bounds="666 0 614 720">
+    <image id="photo-slot-carrier" data-pptx-placeholder-carrier="true" href="../images/{{IMAGE_COVER}}" x="666" y="0" width="614" height="720" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+  <g id="kicker-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-bounds="75 152 520 24">
+    <text id="kicker-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="170" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="17" fill="#E60023" letter-spacing="1.2">{{KICKER}}</text>
+  </g>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="75 196 560 112">
+    <text id="title-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="276" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="93" fill="#000000" letter-spacing="-1.2">{{TITLE_1}}</text>
+  </g>
+  <g id="title2-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 308 560 112">
+    <text id="title2-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="388" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="93" fill="#E60023" letter-spacing="-1.2">{{TITLE_2}}</text>
+  </g>
+  <g id="lead-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 452 520 32">
+    <text id="lead-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="476" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="21" fill="#33332E">{{LEAD}}</text>
+  </g>
+  <g id="org-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 616 520 24">
+    <text id="org-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="634" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="16" fill="#62625B">{{ORG_DATE}}</text>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="rpe-master" data-pptx-master-name="Red Pin Editorial" data-pptx-layout="02_statement" data-pptx-layout-name="Statement">
+  <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="chip-1" x="765" y="37" width="104" height="29" rx="14.5" fill="#000000" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="chip-2" x="877" y="37" width="104" height="29" rx="14.5" fill="#F6F6F3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="chip-3" x="989" y="37" width="104" height="29" rx="14.5" fill="#F6F6F3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="chip-4" x="1101" y="37" width="104" height="29" rx="14.5" fill="#F6F6F3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="footer-rule" x1="75" y1="675" x2="1205" y2="675" stroke="#DADAD3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="strike" x1="75" y1="398" x2="1205" y2="398" stroke="#E60023" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="wordmark-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 30 300 26">
+    <text id="wordmark-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="54" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="17" fill="#E60023" letter-spacing="-0.3">{{WORDMARK}}</text>
+  </g>
+  <g id="nav-1-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="765 37 104 29">
+    <text id="nav-1-slot-carrier" data-pptx-placeholder-carrier="true" x="817" y="57" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">{{NAV_1}}</text>
+  </g>
+  <g id="nav-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="877 37 104 29">
+    <text id="nav-2-slot-carrier" data-pptx-placeholder-carrier="true" x="929" y="57" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B" text-anchor="middle">{{NAV_2}}</text>
+  </g>
+  <g id="nav-3-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="989 37 104 29">
+    <text id="nav-3-slot-carrier" data-pptx-placeholder-carrier="true" x="1041" y="57" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B" text-anchor="middle">{{NAV_3}}</text>
+  </g>
+  <g id="nav-4-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="1101 37 104 29">
+    <text id="nav-4-slot-carrier" data-pptx-placeholder-carrier="true" x="1153" y="57" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="15" fill="#62625B" text-anchor="middle">{{NAV_4}}</text>
+  </g>
+  <g id="footer-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 676 560 22">
+    <text id="footer-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="690" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14" fill="#62625B">{{FOOTER}}</text>
+  </g>
+  <g id="page-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="1045 676 160 22">
+    <text id="page-slot-carrier" data-pptx-placeholder-carrier="true" x="1205" y="690" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14" fill="#62625B" text-anchor="end">{{PAGE}}</text>
+  </g>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="75 83 1010 44">
+    <text id="title-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="111" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="37" fill="#000000" letter-spacing="-1.2">{{TITLE}}</text>
+  </g>
+  <g id="lead-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 136 1010 34">
+    <text id="lead-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="160" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="29" fill="#33332E">{{LEAD}}</text>
+  </g>
+  <g id="word-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="75 280 1010 220">
+    <text id="word-slot-carrier" data-pptx-placeholder-carrier="true" x="640" y="470" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="253" fill="#E60023" text-anchor="middle" letter-spacing="-1.2">{{WORD}}</text>
+  </g>
+  <g id="tag-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="905 364 300 26">
+    <text id="tag-slot-carrier" data-pptx-placeholder-carrier="true" x="1205" y="386" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="19" fill="#E60023" text-anchor="end">{{TAG}}</text>
+  </g>
+  <g id="source-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="675 640 530 20">
+    <text id="source-slot-carrier" data-pptx-placeholder-carrier="true" x="1205" y="660" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="13" fill="#91918C" text-anchor="end">{{SOURCE}}</text>
+  </g>
+</svg>

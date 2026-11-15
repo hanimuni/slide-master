@@ -1,0 +1,102 @@
+{
+  "deck_id": "red-pin-editorial",
+  "display_name": "Red Pin Editorial Deck",
+  "source": {
+    "deck": "projects/20261114_그냥드림_pinterest_fx/exports/20261114_그냥드림_대국민발표_15화면.pptx",
+    "built_at": "2026-11-15",
+    "screens": 15,
+    "slides": 27,
+    "design_reference": "DESIGN-pinterest.md (user supplied, web px tokens)",
+    "build_canvas_pt": [960, 540],
+    "template_canvas_px": [1280, 720],
+    "pt_to_px": 1.3333
+  },
+  "colors": {
+    "canvas": "#FFFFFF",
+    "surface_soft": "#FBFBF9",
+    "card": "#F6F6F3",
+    "secondary_bg": "#E5E5E0",
+    "hairline": "#DADAD3",
+    "ink": "#000000",
+    "body": "#33332E",
+    "mute": "#62625B",
+    "ash": "#91918C",
+    "surface_dark": "#262622",
+    "accent": "#E60023"
+  },
+  "color_rules": {
+    "accent_per_screen": 1,
+    "accent_uses": ["wordmark", "active nav chip", "click pill", "strike line", "map pin", "card number"],
+    "big_numbers": "ink or white, never accent",
+    "trademark_note": "#E60023 is Pinterest brand red; swap for an institutional colour on public distribution"
+  },
+  "typography": {
+    "family": "Pretendard",
+    "stack": "'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif",
+    "far_east_name_required": true,
+    "weights": { "regular": 400, "medium": 500, "semibold": 600 },
+    "scale_px_at_1280": {
+      "cover_title": 93,
+      "statement": [59, 253],
+      "page_title": 37,
+      "governing": 29,
+      "card_head": 28,
+      "subheading": 24,
+      "body": 21,
+      "body_sm": 19,
+      "caption": 16,
+      "source": 13
+    },
+    "tracking": { "display": -1.2, "page_title": -1.2, "card_head": -0.5, "body": 0 },
+    "line_height": { "title": 1.15, "body": 1.4 }
+  },
+  "grid_px": {
+    "margin_x": 75,
+    "body_top": 187,
+    "body_bottom": 651,
+    "gutter": 21,
+    "base": 11,
+    "card": { "width": 363, "height": 357, "pad": 32, "radius": 16 }
+  },
+  "chrome_px": {
+    "wordmark": { "x": 75, "y": 40, "size": 17 },
+    "nav_chip": { "y": 37, "height": 29, "width": 104, "gap": 8, "radius": "pill", "size": 15, "right_edge": 1205 },
+    "title": { "x": 75, "y": 83, "size": 37 },
+    "governing": { "x": 75, "y": 136, "size": 29 },
+    "source": { "y": 651, "size": 13, "align": "end" },
+    "footer_rule": { "y": 675, "weight": 1 },
+    "footer_text": { "y": 685, "size": 14 }
+  },
+  "radius_px": { "card": 16, "large": 32, "pill": 9999, "forbidden_between": [17, 31] },
+  "shadow": { "cards": "none", "modal_only": { "blur": 16, "dy": 4, "opacity": 0.2 } },
+  "dark_board": { "fill": "#262622", "max_screens_per_deck": 4, "uses": ["headline figure", "quote", "guide / CTA"] },
+  "pages": [
+    { "file": "01_cover.svg", "type": "cover", "chrome": false, "image_slots": 1 },
+    { "file": "02_statement.svg", "type": "statement", "chrome": true, "image_slots": 0 },
+    { "file": "03_toc.svg", "type": "contents", "chrome": true, "image_slots": 1 },
+    { "file": "04_photo_mosaic.svg", "type": "photo_text", "chrome": true, "image_slots": 1 },
+    { "file": "05_cards.svg", "type": "cards", "chrome": true, "image_slots": 0 },
+    { "file": "06_stat_dark.svg", "type": "stat", "chrome": true, "image_slots": 0, "dark": true },
+    { "file": "07_compare.svg", "type": "compare", "chrome": true, "image_slots": 0 },
+    { "file": "08_closing.svg", "type": "closing", "chrome": false, "image_slots": 0 }
+  ],
+  "motion_recipes": {
+    "01_cover": 201,
+    "02_statement": 383,
+    "03_toc": 394,
+    "04_photo_mosaic": 208,
+    "05_cards": [335, "tools/s11_models.ps1"],
+    "06_stat_dark": [112, 128],
+    "07_compare": 378,
+    "08_closing": 187,
+    "also_used_in_source_deck": [392, 115, 368, 188]
+  },
+  "prohibitions": [
+    "decorative gradients",
+    "card drop shadows (modal layer only)",
+    "sharp-cornered buttons",
+    "a second accent colour",
+    "radius values between 16 and 32 px",
+    "text laid directly on a photo without a scrim or pill"
+  ]
+}
