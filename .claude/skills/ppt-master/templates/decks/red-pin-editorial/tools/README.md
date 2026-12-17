@@ -3,7 +3,7 @@
 이 디자인 시스템 하나에만 딸린 **손으로 돌리는** PowerShell 도구다. 파이프라인의 어떤 단계도 이것을 부르지 않고,
 `layouts_index` · `decks_index` · Step 3도 이 폴더를 읽지 않는다.
 
-쓰임새는 하나다 — [`pptx-com-effects`](../../../../pptx-com-effects) 카탈로그 레시피로 만든 **움직이는 장면**을
+쓰임새는 하나다 — [`pptx-com-effects`](https://github.com/hanimuni/slide-effects-skills) 카탈로그 레시피로 만든 **움직이는 장면**을
 이 스펙의 색·서체·크롬으로 끌어내리는 것. SVG 로스터는 정지 화면만 담으므로, 발표용 모션이 필요하면 이쪽을 쓴다.
 
 > 전제: Windows + 데스크톱 PowerPoint. 모든 스크립트는 **ASCII 전용**이고 한글은 전부 **매개변수로** 받는다

@@ -11,12 +11,10 @@
 
   <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
 
-  <g id="decor-tint">
-    <ellipse cx="483" cy="111" rx="48" ry="55" fill="url(#tint)"/>
-    <ellipse cx="80" cy="500" rx="38" ry="44" fill="url(#tint)"/>
-    <ellipse cx="1232" cy="248" rx="48" ry="42" fill="url(#tint)"/>
-    <ellipse cx="300" cy="716" rx="86" ry="60" fill="url(#tint)"/>
-  </g>
+  <ellipse id="decor-tint-1" cx="483" cy="111" rx="48" ry="55" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="decor-tint-2" cx="80" cy="500" rx="38" ry="44" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="decor-tint-3" cx="1232" cy="248" rx="48" ry="42" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="decor-tint-4" cx="300" cy="716" rx="86" ry="60" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
 
   <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="340 80 600 72">
     <text id="title-carrier" data-pptx-placeholder-carrier="true" x="640" y="128" text-anchor="middle"
@@ -25,7 +23,8 @@
           fill="#404040">{{TITLE}}</text>
   </g>
 
-  <g id="toc-items" data-pptx-placeholder="body" data-pptx-placeholder-idx="2" data-pptx-placeholder-bounds="96 240 1088 400">
+  <!-- 2x2 items: number disc + label + description per item; Slide-local content (no single carrier). -->
+  <g id="toc-items">
     <g id="toc-1">
       <ellipse cx="122" cy="280" rx="34" ry="34" fill="url(#tint)"/>
       <text x="96" y="296" font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="48" fill="#404040">{{NUM_1}}</text>

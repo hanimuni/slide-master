@@ -14,18 +14,12 @@
 
   <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
 
-  <g id="decor-tint">
-    <path d="M 1280,0 L 900,0 C 820,90 870,180 905,260 C 940,340 830,390 760,470 C 700,540 740,620 820,720 L 1280,720 Z" fill="url(#tint)"/>
-    <ellipse cx="77" cy="311" rx="76" ry="153" fill="url(#tint)"/>
-    <ellipse cx="501" cy="719" rx="87" ry="84" fill="url(#tint)"/>
-  </g>
-
-  <g id="decor-float">
-    <circle cx="1014" cy="356" r="55" fill="#FFFFFF" filter="url(#float)"/>
-    <circle cx="950" cy="652" r="27" fill="#FFFFFF" filter="url(#float)"/>
-  </g>
-
-  <circle id="accent-dot" cx="843" cy="75" r="24" fill="#F9DB2F"/>
+  <path id="decor-blob" d="M 1280,0 L 900,0 C 820,90 870,180 905,260 C 940,340 830,390 760,470 C 700,540 740,620 820,720 L 1280,720 Z" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="decor-tint-1" cx="77" cy="311" rx="76" ry="153" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="decor-tint-2" cx="501" cy="719" rx="87" ry="84" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="decor-float-1" cx="1014" cy="356" r="55" fill="#FFFFFF" filter="url(#float)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="decor-float-2" cx="950" cy="652" r="27" fill="#FFFFFF" filter="url(#float)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="accent-dot" cx="843" cy="75" r="24" fill="#F9DB2F" data-pptx-layer="layout" data-pptx-editable="false"/>
 
   <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="255 238 760 96">
     <text id="title-carrier" data-pptx-placeholder-carrier="true" x="255" y="295"
@@ -42,7 +36,6 @@
   </g>
 
   <g id="body-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="254 404 560 80">
-    <text x="254" y="432" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#707070">{{BODY_1}}</text>
-    <text x="254" y="470" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#707070">{{BODY_2}}</text>
+    <text id="body-carrier" data-pptx-placeholder-carrier="true" x="254" y="432" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#707070">{{BODY_1}}<tspan x="254" dy="38">{{BODY_2}}</tspan></text>
   </g>
 </svg>

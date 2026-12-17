@@ -47,7 +47,7 @@ Templates are organized into three kinds, each in its own directory:
 
 - [`templates/brands/README.md`](../.claude/skills/ppt-master/templates/brands/README.md) — identity-only presets (color / typography / logo / voice / icon style), no SVG pages; anthropic, apple, google, jangpm, mckinsey, naver
 - [`templates/layouts/README.md`](../.claude/skills/ppt-master/templates/layouts/README.md) — structure-only patterns (canvas / page structure / page types / SVG roster), no identity; academic_defense, government_blue/red, ai_ops, medical_university, pixel_retro, psychology_attachment
-- [`templates/decks/README.md`](../.claude/skills/ppt-master/templates/decks/README.md) — full identity + structure references (including the middle segment); apple, growup, jangpm, larana, mckinsey, naver_ir
+- [`templates/decks/README.md`](../.claude/skills/ppt-master/templates/decks/README.md) — full identity + structure references (including the middle segment); apple, creative-yellow-blob, growup, jangpm, larana, mckinsey, naver_ir, red-pin-editorial
 
 Full data model + fusion / conflict-resolution rules: [`docs/templates-architecture.md`](./templates-architecture.md).
 

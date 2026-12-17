@@ -11,26 +11,23 @@
 
   <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
 
-  <g id="decor-tint">
-    <ellipse cx="1240" cy="60" rx="92" ry="80" fill="url(#tint)"/>
-    <ellipse cx="120" cy="712" rx="104" ry="56" fill="url(#tint)"/>
-  </g>
+  <ellipse id="decor-tint-1" cx="1240" cy="60" rx="92" ry="80" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="decor-tint-2" cx="120" cy="712" rx="104" ry="56" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="accent-rule" x="96" y="155" width="80" height="5" fill="#F9DB2F" data-pptx-layer="layout" data-pptx-editable="false"/>
 
-  <g id="header">
-    <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="96 80 900 64">
-      <text id="title-carrier" data-pptx-placeholder-carrier="true" x="96" y="128"
-            font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
-            font-size="48" letter-spacing="-0.24"
-            fill="#404040">{{TITLE}}</text>
-    </g>
-    <rect id="accent-rule" x="96" y="155" width="80" height="5" fill="#F9DB2F"/>
-    <text id="governing" x="96" y="212"
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="96 80 900 64">
+    <text id="title-carrier" data-pptx-placeholder-carrier="true" x="96" y="128"
+          font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
+          font-size="48" letter-spacing="-0.24"
+          fill="#404040">{{TITLE}}</text>
+  </g>
+  <g id="governing-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="2" data-pptx-placeholder-bounds="96 180 1088 44">
+    <text id="governing" data-pptx-placeholder-carrier="true" x="96" y="212"
           font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif"
-          font-size="32" fill="#404040"
-          data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="2">{{GOVERNING}}</text>
+          font-size="32" fill="#404040">{{GOVERNING}}</text>
   </g>
 
-  <g id="stat" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="96 270 1088 330">
+  <g id="stat">
     <text x="96" y="330" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#A2A2A2">{{BEFORE_LABEL}}</text>
     <text x="96" y="412" font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="80" fill="#A2A2A2">{{BEFORE_VALUE}}</text>
     <rect x="96" y="440" width="300" height="28" rx="14" fill="#EDEDED"/>

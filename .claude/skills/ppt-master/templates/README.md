@@ -18,7 +18,7 @@ The `layouts/` directory contains structure-only page skeletons (canvas / page t
 
 Every brand/layout/deck package uses one workspace routing contract. Whether created under this library or under `projects/`, source files live in `templates/`, bitmaps in `images/`, runtime icons in `icons/`, and on-demand review files in `exports/`. Empty optional directories are omitted, so a normal checked-in workspace has no `exports/`. Library `exports/` directories are Git-ignored, and Step 3 never copies them. Existing flat packages remain readable; flat placement alone does not imply legacy Master/Layout metadata.
 
-A workspace may also carry an optional `tools/` directory: hand-run helper scripts that belong to that one design system and are called by a person, never by a pipeline step (currently only [decks/creative-yellow-blob/tools](./decks/creative-yellow-blob/tools/README.md), which forces externally built scenes onto its palette and chrome). Nothing in the index or in Step 3 reads it.
+A workspace may also carry an optional `tools/` directory: hand-run helper scripts that belong to that one design system and are called by a person, never by a pipeline step (currently [decks/creative-yellow-blob/tools](./decks/creative-yellow-blob/tools/README.md) and [decks/red-pin-editorial/tools](./decks/red-pin-editorial/tools/README.md), which force externally built scenes onto their deck's palette and chrome). Nothing in the index or in Step 3 reads it.
 
 ## Brand Identity Presets
 

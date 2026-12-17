@@ -14,11 +14,9 @@
 
   <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
 
-  <g id="decor-tint">
-    <ellipse cx="438" cy="105" rx="68" ry="73" fill="url(#tint)"/>
-    <ellipse cx="60" cy="690" rx="88" ry="60" fill="url(#tint)"/>
-    <ellipse cx="1244" cy="300" rx="52" ry="58" fill="url(#tint)"/>
-  </g>
+  <ellipse id="decor-tint-1" cx="438" cy="105" rx="68" ry="73" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="decor-tint-2" cx="60" cy="690" rx="88" ry="60" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="decor-tint-3" cx="1244" cy="300" rx="52" ry="58" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
 
   <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="340 80 600 64">
     <text id="title-carrier" data-pptx-placeholder-carrier="true" x="640" y="128" text-anchor="middle"
@@ -26,13 +24,14 @@
           font-size="48" letter-spacing="-0.24"
           fill="#404040">{{TITLE}}</text>
   </g>
+  <g id="governing-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="2" data-pptx-placeholder-bounds="96 154 1088 44">
+    <text id="governing" data-pptx-placeholder-carrier="true" x="640" y="186" text-anchor="middle"
+          font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif"
+          font-size="32" fill="#404040">{{GOVERNING}}</text>
+  </g>
 
-  <text id="governing" x="640" y="186" text-anchor="middle"
-        font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif"
-        font-size="32" fill="#404040"
-        data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="2">{{GOVERNING}}</text>
-
-  <g id="nup" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="96 250 1088 390">
+  <!-- Three items: number disc + label + two description lines each; Slide-local content (no single carrier). -->
+  <g id="nup">
     <g id="item-1">
       <circle cx="260" cy="318" r="56" fill="#F9DB2F"/>
       <text x="260" y="332" text-anchor="middle" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="37" fill="#404040">{{NUM_1}}</text>

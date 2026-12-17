@@ -17,10 +17,10 @@ replication_mode: standard
 page_count: 8
 theme_mode: mixed
 placeholders:
-  01_cover: ["{{KICKER}}", "{{TITLE_1}}", "{{TITLE_2}}", "{{LEAD}}", "{{ORG_DATE}}", "{{IMAGE_COVER}}"]
+  01_cover: ["{{KICKER}}", "{{TITLE_1}}", "{{TITLE_2}}", "{{LEAD}}", "{{ORG_DATE}}"]
   02_statement: ["{{TITLE}}", "{{LEAD}}", "{{WORD}}", "{{TAG}}", "{{SOURCE}}"]
-  03_toc: ["{{TITLE_1}}", "{{TITLE_2}}", "{{LEAD}}", "{{ITEM_1_HEAD}}", "{{ITEM_1_SUB}}", "{{IMAGE_PORTRAIT}}"]
-  04_photo_mosaic: ["{{KICKER}}", "{{TITLE_1}}", "{{TITLE_2}}", "{{BODY_1}}", "{{BODY_2}}", "{{FIGURE}}", "{{FIGURE_LABEL}}", "{{IMAGE_MOSAIC_1}}", "{{IMAGE_MOSAIC_2}}", "{{IMAGE_MOSAIC_3}}", "{{IMAGE_MOSAIC_4}}", "{{IMAGE_MOSAIC_5}}"]
+  03_toc: ["{{TITLE_1}}", "{{TITLE_2}}", "{{LEAD}}", "{{ITEM_1_HEAD}}", "{{ITEM_1_SUB}}"]
+  04_photo_mosaic: ["{{KICKER}}", "{{TITLE_1}}", "{{TITLE_2}}", "{{BODY_1}}", "{{BODY_2}}", "{{FIGURE}}", "{{FIGURE_LABEL}}"]
   05_cards: ["{{TITLE}}", "{{LEAD}}", "{{CARD_1_NO}}", "{{CARD_1_HEAD}}", "{{CARD_1_BODY}}", "{{CARD_1_CASE}}", "{{SOURCE}}"]
   06_stat_dark: ["{{FIGURE}}", "{{UNIT}}", "{{CAPTION}}", "{{CHIP_1}}", "{{CHIP_2}}", "{{X_1}}", "{{X_LAST}}", "{{SOURCE}}"]
   07_compare: ["{{TITLE}}", "{{LEAD}}", "{{P1_BEFORE}}", "{{P1_AFTER}}", "{{P1_LABEL}}", "{{P2_BEFORE}}", "{{P2_AFTER}}", "{{P2_LABEL}}", "{{SOURCE}}"]
@@ -181,7 +181,7 @@ chrome_placeholders: ["{{WORDMARK}}", "{{NAV_1}}", "{{NAV_2}}", "{{NAV_3}}", "{{
 - 모자이크(04)는 한 장을 불규칙한 칸으로 나눈 것이다. 여러 장을 섞지 않는다.
 - 인물 사진은 정면·자연광·따뜻한 중성 톤. 기관 로고·간판 글자가 보이지 않게 한다.
 - 생성 이미지를 쓰면 화면 한 곳에 'AI 생성 이미지'를 밝힌다.
-- 템플릿에는 샘플 사진을 넣지 않는다. 적용할 때 프로젝트의 `images/`에서 가져오고 SVG는 `../images/<name>`로 참조한다.
+- 템플릿에는 샘플 사진을 넣지 않는다. 사진 슬롯은 투명한 자리 표시 이미지 `../images/photo_slot.png`를 가리키고(미리보기 내보내기가 깨지지 않게 하려는 것), 적용할 때 프로젝트 `images/`의 실제 사진 `../images/<name>`로 바꾼다.
 
 ---
 

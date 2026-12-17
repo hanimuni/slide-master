@@ -48,7 +48,7 @@
     <text id="page-slot-carrier" data-pptx-placeholder-carrier="true" x="1205" y="690" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14" fill="#62625B" text-anchor="end">{{PAGE}}</text>
   </g>
   <g id="photo-slot" data-pptx-placeholder="picture" data-pptx-placeholder-bounds="760 120 440 440">
-    <image id="photo-slot-carrier" data-pptx-placeholder-carrier="true" href="../images/{{IMAGE_PORTRAIT}}" x="760" y="120" width="440" height="440" preserveAspectRatio="xMidYMid slice"/>
+    <image id="photo-slot-carrier" data-pptx-placeholder-carrier="true" href="../images/photo_slot.png" x="760" y="120" width="440" height="440" preserveAspectRatio="xMidYMid slice"/>
   </g>
   <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="75 96 540 56">
     <text id="title-slot-carrier" data-pptx-placeholder-carrier="true" x="75" y="140" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="52" fill="#000000" letter-spacing="-1.2">{{TITLE_1}}</text>

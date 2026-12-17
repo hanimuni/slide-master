@@ -14,29 +14,26 @@
 
   <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
 
-  <g id="decor-tint">
-    <ellipse cx="80" cy="70" rx="96" ry="88" fill="url(#tint)"/>
-    <ellipse cx="1210" cy="250" rx="70" ry="76" fill="url(#tint)"/>
-  </g>
+  <ellipse id="decor-tint-1" cx="80" cy="70" rx="96" ry="88" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="decor-tint-2" cx="1210" cy="250" rx="70" ry="76" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="wave" d="M 0,470 C 210,400 340,520 540,500 C 740,480 880,392 1060,430 C 1140,447 1210,470 1280,462 L 1280,720 L 0,720 Z" fill="#F9DB2F" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="decor-float" cx="1118" cy="372" r="30" fill="#FFFFFF" filter="url(#float)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="accent-rule" x="96" y="168" width="80" height="5" fill="#F9DB2F" data-pptx-layer="layout" data-pptx-editable="false"/>
 
-  <path id="wave" d="M 0,470 C 210,400 340,520 540,500 C 740,480 880,392 1060,430 C 1140,447 1210,470 1280,462 L 1280,720 L 0,720 Z" fill="#F9DB2F"/>
-
-  <circle cx="1118" cy="372" r="30" fill="#FFFFFF" filter="url(#float)"/>
-
-  <g id="message-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="96 180 900 180">
+  <g id="message-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="96 180 900 90">
     <text id="title-carrier" data-pptx-placeholder-carrier="true" x="96" y="248"
           font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
           font-size="64" letter-spacing="-0.64"
           fill="#404040">{{MESSAGE_1}}</text>
-    <text x="96" y="330"
-          font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
-          font-size="64" letter-spacing="-0.64"
-          fill="#404040">{{MESSAGE_2}}</text>
   </g>
+  <!-- Second message line; Slide-local so the title frame does not re-wrap both lines together. -->
+  <text id="message-2" x="96" y="330"
+        font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
+        font-size="64" letter-spacing="-0.64"
+        fill="#404040">{{MESSAGE_2}}</text>
 
-  <rect id="accent-rule" x="96" y="168" width="80" height="5" fill="#F9DB2F"/>
-
-  <g id="contact-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="2" data-pptx-placeholder-bounds="96 540 700 130">
+  <!-- Contact lines (first line SemiBold, so they export as separate frames); Slide-local content. -->
+  <g id="contact">
     <text x="96" y="566" font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#404040">{{CONTACT_1}}</text>
     <text x="96" y="606" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#404040">{{CONTACT_2}}</text>
     <text x="96" y="646" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#404040">{{CONTACT_3}}</text>

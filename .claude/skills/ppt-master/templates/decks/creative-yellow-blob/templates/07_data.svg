@@ -14,53 +14,53 @@
 
   <rect id="master-bg" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
 
-  <g id="decor-tint">
-    <ellipse cx="420" cy="40" rx="72" ry="73" fill="url(#tint)"/>
-    <ellipse cx="1180" cy="24" rx="85" ry="36" fill="url(#tint)"/>
-    <ellipse cx="20" cy="560" rx="22" ry="73" fill="url(#tint)"/>
-  </g>
+  <ellipse id="decor-tint-1" cx="420" cy="40" rx="72" ry="73" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="decor-tint-2" cx="1180" cy="24" rx="85" ry="36" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="decor-tint-3" cx="20" cy="560" rx="22" ry="73" fill="url(#tint)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="summary-card-shadow" x="108" y="242" width="396" height="348" rx="28" fill="#FFFFFF" filter="url(#card)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="summary-card-panel" x="96" y="230" width="396" height="348" rx="24" fill="#F9DB2F" data-pptx-layer="layout" data-pptx-editable="false"/>
 
-  <g id="header">
-    <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="340 64 600 64">
-      <text id="title-carrier" data-pptx-placeholder-carrier="true" x="640" y="112" text-anchor="middle"
-            font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
-            font-size="48" letter-spacing="-0.24"
-            fill="#404040">{{TITLE}}</text>
-    </g>
-    <text id="governing" x="640" y="166" text-anchor="middle"
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="340 64 600 64">
+    <text id="title-carrier" data-pptx-placeholder-carrier="true" x="640" y="112" text-anchor="middle"
+          font-family="'Pretendard ExtraBold', Pretendard, 'Malgun Gothic', sans-serif"
+          font-size="48" letter-spacing="-0.24"
+          fill="#404040">{{TITLE}}</text>
+  </g>
+  <g id="governing-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="2" data-pptx-placeholder-bounds="96 134 1088 44">
+    <text id="governing" data-pptx-placeholder-carrier="true" x="640" y="166" text-anchor="middle"
           font-family="'Pretendard SemiBold', Pretendard, 'Malgun Gothic', sans-serif"
-          font-size="32" fill="#404040"
-          data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="2">{{GOVERNING}}</text>
+          font-size="32" fill="#404040">{{GOVERNING}}</text>
   </g>
 
-  <g id="summary-card" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="96 230 420 372">
-    <rect x="108" y="242" width="396" height="348" rx="28" fill="#FFFFFF" filter="url(#card)"/>
-    <rect x="96" y="230" width="396" height="348" rx="24" fill="#F9DB2F"/>
+  <g id="chart-slot" data-pptx-placeholder="chart" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="560 230 624 348">
+    <g id="chartArea" data-pptx-native="chart" data-pptx-placeholder-carrier="true">
+      <metadata data-pptx-native="chart">
+      {
+        "type": "column",
+        "x": 560, "y": 230, "width": 624, "height": 348,
+        "series": [{"name": "{{SERIES_NAME}}", "values": [0, 0, 0, 0, 0, 0]}],
+        "categories": ["{{C1}}", "{{C2}}", "{{C3}}", "{{C4}}", "{{C5}}", "{{C6}}"],
+        "style": {"fill": "#F9DB2F", "font_family": "Pretendard", "font_size": 15, "label_color": "#A2A2A2"}
+      }
+      </metadata>
+      <rect x="560" y="230" width="624" height="348" fill="none"/>
+      <rect x="596" y="440" width="52" height="138" fill="#F9DB2F"/>
+      <rect x="690" y="396" width="52" height="182" fill="#F9DB2F"/>
+      <rect x="784" y="352" width="52" height="226" fill="#F9DB2F"/>
+      <rect x="878" y="330" width="52" height="248" fill="#F9DB2F"/>
+      <rect x="972" y="288" width="52" height="290" fill="#F9DB2F"/>
+      <rect x="1066" y="252" width="52" height="326" fill="#F9DB2F"/>
+      <line x1="560" y1="578" x2="1184" y2="578" stroke="#D9D9D9" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- Card label + three lines; Slide-local content over the layout card panel. -->
+  <g id="summary-card">
     <text x="128" y="290" font-family="'Pretendard Bold', Pretendard, 'Malgun Gothic', sans-serif" font-size="27" fill="#404040">{{CARD_LABEL}}</text>
     <text x="128" y="350" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#404040">{{CARD_1}}</text>
     <text x="128" y="392" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#404040">{{CARD_2}}</text>
     <text x="128" y="434" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="24" fill="#404040">{{CARD_3}}</text>
   </g>
 
-  <g id="chartArea" data-pptx-native="chart" data-pptx-placeholder="chart" data-pptx-placeholder-idx="4">
-    <metadata data-pptx-native="chart">
-    {
-      "type": "column",
-      "x": 560, "y": 230, "width": 624, "height": 348,
-      "series": [{"name": "{{SERIES_NAME}}", "values": [0, 0, 0, 0, 0, 0]}],
-      "categories": ["{{C1}}", "{{C2}}", "{{C3}}", "{{C4}}", "{{C5}}", "{{C6}}"],
-      "style": {"fill": "#F9DB2F", "font_family": "Pretendard", "font_size": 15, "label_color": "#A2A2A2"}
-    }
-    </metadata>
-    <rect x="560" y="230" width="624" height="348" fill="none"/>
-    <rect x="596" y="440" width="52" height="138" fill="#F9DB2F"/>
-    <rect x="690" y="396" width="52" height="182" fill="#F9DB2F"/>
-    <rect x="784" y="352" width="52" height="226" fill="#F9DB2F"/>
-    <rect x="878" y="330" width="52" height="248" fill="#F9DB2F"/>
-    <rect x="972" y="288" width="52" height="290" fill="#F9DB2F"/>
-    <rect x="1066" y="252" width="52" height="326" fill="#F9DB2F"/>
-    <line x1="560" y1="578" x2="1184" y2="578" stroke="#D9D9D9" stroke-width="1"/>
-  </g>
-
-  <text x="96" y="664" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#A2A2A2">{{SOURCE}}</text>
+  <text id="source" x="96" y="664" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#A2A2A2">{{SOURCE}}</text>
 </svg>
